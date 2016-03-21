@@ -32,10 +32,10 @@ Continue Javascript tutorials
   - "While" loops in JS
 Final 30 second app pitches
 
-Week 5:
-April 11th - April 15th
-Continue Javascript tutorials  
-  - Control flow
-Final Mock interviews
-Complete final assessments
+### Week 5:  
+#### April 11th - April 15th  
+Continue Javascript tutorials   
+  - Control flow  
+Final Mock interviews  
+Complete final assessments  
 
