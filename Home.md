@@ -7,16 +7,16 @@ Here's a schedule for what we'll be covering over the next few weeks.
 ### Week 1:
 #### March 14th - 18th
 Reviewed HTML and CSS
-Started Git-it tutorial
-Discussed how the internet works
+Started Git-it tutorial  
+Discussed how the internet works  
 
 ### Week 2:
 #### March 21st - 25th (Off 25th for Good Friday?)
-Complete Git-it tutorial
+Complete Git-it tutorial  
 Begin Javascript tutorials - https://www.codecademy.com/courses/getting-started-v2  
-  - Intro to Javascript
-Review Developer Requirements
-30 second app pitches from everyone
+  - Intro to Javascript  
+Review Developer Requirements  
+30 second app pitches from everyone  
 
 ### Week 3:
 #### March 28th - April 1st (Off 28th for Family Day?)
