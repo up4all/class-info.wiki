@@ -5,7 +5,7 @@ You will be creating a project that builds a website using HTML and Bootstrap. T
 1. Create your project folder. If you forget how to do this, please refer to the steps you ran through on [Git-it](jlord.us/git-it/)  
 2. Download and unzip bootstrap.  
   * https://github.com/twbs/bootstrap/releases/download/v3.3.6/bootstrap-3.3.6-dist.zip
-3. Create your file structure. It should look something like this:
+3. Create your file structure. It should look something like this:  
 ```
 /project-folder  
  index.html
@@ -20,7 +20,8 @@ You will be creating a project that builds a website using HTML and Bootstrap. T
    glyphicons-halflings-regular.woff2
  /js
    bootstrap.js
-```
+```  
+
 4. When you've finished building your website, you'll get it ready to commit. From your project folder run these commands:  
   * Initialize the repo - `git init`  
   * Add your files to the repo - `git add .`  
