@@ -11,15 +11,16 @@ Started Git-it tutorial
 Discussed how the internet works  
 
 ### Week 2:
-#### March 21st - 25th (Off 25th for Good Friday?)
+#### March 21st - 24th
 Complete Git-it tutorial  
+Begin simple HTML/Bootstrap projects
+
+### Week 3:
+#### March 29th - April 1st
 Begin Javascript tutorials - https://www.codecademy.com/courses/getting-started-v2  
   - Intro to Javascript  
 Review Developer Requirements  
-30 second app pitches from everyone  
-
-### Week 3:
-#### March 28th - April 1st (Off 28th for Family Day?)
+30 second app pitches from everyone 
 Continue Javascript tutorials
   - Functions  
 Complete mid-month assessment
