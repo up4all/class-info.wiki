@@ -22,7 +22,7 @@ What's a directory?
 What's a file?  
 What's a working directory?  
 What do I mean when I say change to your project directory?  
-  - How would I do that?  
+How do I change to my project directory?    
 What is a docroot or document root?  
 
 ### Git understanding questions:  
