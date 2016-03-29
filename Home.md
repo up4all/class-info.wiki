@@ -11,8 +11,7 @@ https://docs.google.com/spreadsheets/d/1O1L_IdEHrAQVpqBG9kCw0C5on5Z7ZMN25nPn0kRH
 #### March 29th - April 1st  
 * Begin and attempt to complete your projects as outlined here - [HTML, Bootstrap and CSS Project](https://github.com/up4all/class-info/wiki/HTML,-Bootstrap-and-Git)  
 * Accept invitation to the Up4All Github organization  
-* Accept invitation to join Slack  
-* Review Content Management Systems  
+* Accept invitation to join Slack    
 * Begin Javascript tutorials  
-  - **Start with Code School. Click "Play Course for Free"** https://www.codeschool.com/courses/javascript-road-trip-part-1
-
+  - **Start with Code School. Click "Play Course for Free"** https://www.codeschool.com/courses/javascript-road-trip-part-1  
+* Review Content Management Systems
