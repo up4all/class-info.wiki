@@ -6,13 +6,12 @@ What are the elements of a command?
 
 ### Javascript questions:
 What's the order of operations in math?  
-  - What's the acronym for remembering the order of operations?  
+What's the acronym for remembering the order of operations?  
 What's a boolean?  
 What are the javascript data types?  
 When do you use "var" in front of your variables?  
-  - Explain the scope of variables declared using "var" and those declared without "var"
+Explain the scope of variables declared using "var" and those declared without "var"  
 How can we debug in the browser?  
-  - console.log()  
 
 ### General questions:  
 What's a URL?  
