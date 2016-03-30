@@ -14,4 +14,5 @@ https://docs.google.com/spreadsheets/d/1O1L_IdEHrAQVpqBG9kCw0C5on5Z7ZMN25nPn0kRH
 * Accept invitation to join Slack    
 * Begin Javascript tutorials  
   - **Start with Code School. Click "Play Course for Free"** https://www.codeschool.com/courses/javascript-road-trip-part-1  
+  - **JQuery Intro!** !!PLEASE MAKE SURE YOU'RE SIGNED IN SO YOU CAN SAVE YOUR PROGRESS!! http://try.jquery.com  
 * Review Content Management Systems
