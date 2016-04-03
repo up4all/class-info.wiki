@@ -1,7 +1,3 @@
-Welcome to the up4all wiki!  
-
-Here you'll find notes and information from topics discussed in class.  
-
 ### This week for February Cohort  
 #### April 4th - 8th      
 1. Complete Javascript Road Trip Part 1 - **You should be finished with this by lunch time on Monday**
