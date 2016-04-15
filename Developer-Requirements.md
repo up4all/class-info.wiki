@@ -1,4 +1,3 @@
-## Developer Requirements:
 #### How the internet works  
   - Requests and responses, advantages and disadvantages of running code client vs server side
 
